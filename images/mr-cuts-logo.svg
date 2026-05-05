@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Mr Cuts logo concept</title>
+  <desc id="desc">A bold barber shop logo mark with MC lettering and barber pole stripes.</desc>
+  <rect width="240" height="240" fill="#151515"/>
+  <path d="M0 0h240v28H0zM0 212h240v28H0z" fill="#B3262D"/>
+  <path d="M24 0h18l174 240h-18L24 0zM78 0h18l174 240h-18L78 0z" fill="#F7F3ED" opacity=".16"/>
+  <circle cx="120" cy="120" r="78" fill="none" stroke="#D7D9DC" stroke-width="8"/>
+  <path d="M62 153V87h18l22 36 22-36h18v66h-18v-36l-18 29h-8l-18-29v36H62z" fill="#F7F3ED"/>
+  <path d="M156 132c0-22 17-39 41-39 10 0 18 2 25 7l-8 16c-5-3-10-5-16-5-13 0-22 9-22 21s9 21 22 21c6 0 11-2 16-5l8 16c-7 5-16 7-25 7-24 0-41-17-41-39z" fill="#F7F3ED"/>
+  <path d="M54 183h132" stroke="#B3262D" stroke-width="10" stroke-linecap="square"/>
+  <text x="120" y="205" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#F7F3ED">TUGGERANONG</text>
+</svg>
